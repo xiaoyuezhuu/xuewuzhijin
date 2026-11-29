@@ -1,0 +1,69 @@
+{
+  "kind": "daily",
+  "date": "2026-11-29",
+  "slug": "2026-11-29",
+  "generatedAt": "2026-11-29T19:08:58.720Z",
+  "pulse": {
+    "text": "Frontier work is absent; the measurable AI items are a 20-point gain from adversarial authorship tuning and a 4x quota-metering regression for custom agents in Antigravity 1.5.17. Public discussion centers on deployment frictions, from an eviction blamed on a landlord's AI assistant to opaque agentic spend. Researchers are preoccupied with transfer and build loops: EEG foundation models that recognize users at 88-99% instead of actions, predictive high-level signals 50-100 ms before fixation, and cell-free screening to pull functional minibinders straight from computation.",
+    "barometer": 74,
+    "reading": "No capability jump or control failure, only metering and transfer frictions."
+  },
+  "items": [
+    {
+      "title": "Can a Language Model Write Like an Economist?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=can-a-language-model-write-like-an-economist",
+      "source": "Marginal Revolution",
+      "kind": "rss",
+      "publishedAt": "2026-11-28T19:24:06.000Z",
+      "topic": "AI",
+      "note": "Trained on 5,267 draft-to-final pairs with no style rules, a single-GPU open model plus a co-trained length-adjusted judge gained 21.1 and 20.8 points on 191 held-out paragraphs. GPT-6.1 Sol then preferred the human final revisions 70.8% and 68.2% of the time versus ~55% for Claude Opus 5.5. It suggests cheap adversarial tuning can close much of the expert-prose gap that prompted rules could not.",
+      "author": "Tyler Cowen"
+    },
+    {
+      "title": "Can America grow its way out of debt?",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=can-america-grow-its-way-out-of-debt",
+      "source": "Marginal Revolution",
+      "kind": "rss",
+      "publishedAt": "2026-11-29T06:05:34.000Z",
+      "topic": "Economics",
+      "note": "Wolfers argues even AI-driven growth cannot stabilize US debt; Dynan, Elmendorf and Sheiner estimate an extra 0.5 points of productivity still leaves debt at 136% of GDP by 2056, 126% on friendlier distribution. Cowen counters that level remains sustainable for the reserve-currency issuer. The exchange pins the fiscal question to a number rather than to AI optimism.",
+      "author": "Tyler Cowen"
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-11-29T10:46:31.000Z",
+      "topic": "AI",
+      "note": "Controlled runs with a tool-less custom agent show Antigravity 1.5.17 burning exactly 4.00x the weekly and 5-hour quota per native token versus 1.5.16, while the default agent is unchanged at ~$6 API-equivalent per weekly point. No tools, safety calls, or session resumes explain the delta. Metering opacity, not model cost, is what determines what agentic coding actually costs.",
+      "author": "bloopernova",
+      "readingMinutes": 7
+    },
+    {
+      "title": "Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.22.768393v1?rss=1",
+      "source": "bioRxiv Synthetic Biology",
+      "kind": "rss",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "topic": "SynBio",
+      "note": "The platform expresses computationally designed miniproteins by cell-free synthesis and tests binding by ELISA, using beta-catenin to prove out degraders without laborious cell-based screening. Functional binders are identified straight from design batches. That compresses the design-test loop for protein-based degraders and lowers who can iterate on them.",
+      "author": "Bandi, C. K., Bidstrup, E. J., Colina, D., Bunyatov, M. I., Donahue, T. C., Chuquitarco, G., Lai, W. K. M., DeLisa, M. P."
+    },
+    {
+      "title": "Do EEG models fit users or actions? Zero-calibration BCI and limits of cross-user transfer",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.765080v1?rss=1",
+      "source": "bioRxiv Neuroscience",
+      "kind": "rss",
+      "publishedAt": "2026-11-28T00:00:00.000Z",
+      "topic": "Neuroscience",
+      "note": "Across four motor-imagery vocabularies down to five fingers, frozen LaBraM, CBraMod and REVE identify the user at 88-99% within session, and that identity code survives adapters and full fine-tuning. The team formalizes zero-calibration onboarding and still gets a finger decoder to work for unseen users. Foundation EEG models default to fitting who, not what, which transfer has to explicitly undo.",
+      "author": "Bharadwaj, T., Parsana, U., Venkat, G."
+    }
+  ],
+  "stats": {
+    "considered": 81,
+    "sources": 17,
+    "model": "muse-spark-1.3"
+  }
+}
