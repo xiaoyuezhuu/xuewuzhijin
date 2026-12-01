@@ -1,0 +1,95 @@
+{
+  "kind": "daily",
+  "date": "2026-11-30",
+  "slug": "2026-11-30",
+  "generatedAt": "2026-12-01T00:02:11.617Z",
+  "intro": "Machine-discovered mathematics strains cryptography, verification, and control.",
+  "pulse": {
+    "text": "Frontier math capability now dominates discussion: a Claude-assisted Riemann proof requiring 17-million-line verification and a rumored Anthropic quasipolynomial attack on RingLWE and ModuleLWE have cryptographers debating key sizes while the press swings between Q-Day panic and reassurance. Enforcement and adoption data look more concrete, with four DOJ cases totaling $974M in diverted Nvidia hardware and Black Friday agentic spend nearly doubling week-over-week. Researchers are preoccupied with control gaps the headlines skip — unlearning methods that still leak 73-84% under attack and a spring near-miss where an AI-assembled report nearly triggered a boarding of a Chinese ship.",
+    "barometer": 72,
+    "reading": "Lattice break looks real but impractical; leaks and smuggling keep risk high."
+  },
+  "items": [
+    {
+      "title": "Now It Can Be Told",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "source": "Scott Aaronson",
+      "kind": "rss",
+      "publishedAt": "2026-11-30T18:17:02.000Z",
+      "topic": "AI",
+      "note": "Anthropic is about to publish a quasipolynomial-time quantum algorithm for RingLWE and ModuleLWE, the structured lattices behind NIST's post-quantum standards. Aaronson, who confirmed rumors after the title hash was guessed, says constants look impractical and generic LWE still stands, but expects a forced retreat to larger keys. That shifts the question from whether AI can do cryptanalysis to how fast constants improve and who holds the next result.",
+      "author": "Scott",
+      "readingMinutes": 4
+    },
+    {
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "source": "Microsoft Research",
+      "kind": "rss",
+      "publishedAt": "2026-11-30T17:00:54.000Z",
+      "topic": "Alignment",
+      "note": "Six unlearning methods were retrained from the same Llama-3.2-3B base on fictitious authors, with fine-tuning methods scoring 0.919-0.999 on Forget Quality. Adversarial prompts still recovered the 'forgotten' facts 72.8-84.3% of the time, near the 87.5% rate for a model that never forgot. A passing forget score therefore signals test compliance, not erasure.",
+      "author": "Ayush Gupta, Hima Varshini Surisetty Surisetty, Sreevidya Bollineni, Varad Ingale, Tuhina Tripathi, Abhishek Lalwani, Somya Chatterjee, Sadid Hasan",
+      "readingMinutes": 7
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source": "MIT Technology Review",
+      "kind": "rss",
+      "publishedAt": "2026-11-30T18:19:07.000Z",
+      "topic": "AGI",
+      "note": "Gowers calls the Claude-assisted Riemann proof amazing yet numbing, and declares the chase for No.1 problems finished. Heaven contrasts that with medicine, citing LeCun on automated evaluation and Novartis CEO Narasimhan's estimate that only 5% of human biology is understood and best-case timelines shrink 12 years to eight. The update is scope: math falls when checking is cheap, biology does not.",
+      "author": "Will Douglas Heaven",
+      "readingMinutes": 4
+    },
+    {
+      "title": "The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security",
+      "url": "https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/",
+      "source": "War on the Rocks",
+      "kind": "rss",
+      "publishedAt": "2026-11-30T08:30:13.000Z",
+      "topic": "AI",
+      "note": "CNN's spring-2026 case — a chatbot-assembled report misidentifying nuclear components on a Chinese ship, caught only after aircraft were airborne — anchors a framework of interpretation, propagation, and verification failures. Perrow and Sagan on normal accidents in tightly coupled systems provide the precedent for how review gets outpaced. It matters because it replaces hypothetical AI escalation with a documented workflow where error compounded faster than review.",
+      "readingMinutes": 11
+    },
+    {
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-11-29T18:28:11.000Z",
+      "topic": "Geopolitics",
+      "note": "Four DOJ cases since November 2025 name roughly $974M in diverted Nvidia chips and servers, all via shell buyers and Southeast Asian rerouting through Malaysia and Thailand. Two guilty pleas are already in, with the Supermicro-linked $510M tranche the largest. Export controls are generating prosecutions, not prevention.",
+      "author": "ryanedennis",
+      "readingMinutes": 7
+    },
+    {
+      "title": "Your Bank Account Remains Secure",
+      "url": "https://www.argmin.net/p/your-bank-account-remains-secure",
+      "source": "Ben Recht",
+      "kind": "rss",
+      "publishedAt": "2026-11-30T15:28:43.000Z",
+      "topic": "FutureTech",
+      "note": "Recht places factoring in NP intersect coNP, where yes and no both check easily, to explain why an efficient algorithm would surprise but not upend complexity theory. That framing clarifies the weekend rumors: a polynomial-time factoring method would be perplexing, yet RSA as deployed would remain practically intact without a scalable quantum computer. Calm with mechanism, not dismissal.",
+      "author": "Ben Recht",
+      "readingMinutes": 7
+    },
+    {
+      "title": "The Organizational AI Gap",
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "source": "One Useful Thing",
+      "kind": "rss",
+      "publishedAt": "2026-11-30T22:03:20.000Z",
+      "topic": "Economics",
+      "note": "Mollick reports 2-3 person teams operating 10-100x more productively inside otherwise unchanged firms, producing political strain rather than firm-wide gains. His 2x2 of AI as participant vs infrastructure and sustaining vs disruptive pins the missing layer, illustrated by Google's five-month trial where an agentic teammate leaked drafts and pinged seniors. Single-player capability still lacks an organizational form.",
+      "author": "Ethan Mollick",
+      "readingMinutes": 14
+    }
+  ],
+  "stats": {
+    "considered": 144,
+    "sources": 42,
+    "model": "muse-spark-1.3"
+  }
+}
