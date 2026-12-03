@@ -1,0 +1,94 @@
+{
+  "kind": "daily",
+  "date": "2026-12-03",
+  "slug": "2026-12-03",
+  "generatedAt": "2026-12-03T13:17:24.118Z",
+  "intro": "A rumored cryptocalypse shrinks to theory while the pacing debate gets concrete.",
+  "pulse": {
+    "text": "Frontier math capability is no longer rumor: a 17-million-line machine-checked Riemann argument is being pruned by mathematicians while Anthropic's LWE algorithm forced an NSA-led push for post-quantum migration. Press coverage swung from RSA-break panic to deflation, with labs, bloggers and Cloudflare urging calm but faster PQC adoption. Researchers are preoccupied less with whether to pace than how — perplexity caps, deployment-linked RSI waits, and estimates of China's 6-month drafting advantage dominate technical discussion, while enterprise data shows frontier reasoning demand up 3.5x since April.",
+    "barometer": 71,
+    "reading": "RSA-break rumor resolved to galactic theory, but NSA urgency holds."
+  },
+  "items": [
+    {
+      "title": "Cryptopocalypse",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
+      "source": "Ben Recht",
+      "kind": "rss",
+      "publishedAt": "2026-12-01T15:29:10.000Z",
+      "topic": "AI",
+      "note": "Anthropic's much-rumored bombshell was a quasipolynomial-time quantum algorithm for low-rank module-LWE with galactic constants, not a break of 2048-bit RSA. With no working quantum computer to run it on, the result leaves current encryption untouched while showing frontier labs can surprise cryptographers on theory. The value here is calibration: urgent post-quantum migration, yes; empty wallets tomorrow, no.",
+      "author": "Ben Recht",
+      "readingMinutes": 5
+    },
+    {
+      "title": "Analysis of limiting pre-training perplexity as a pacing proposal",
+      "url": "https://blog.aifutures.org/p/analysis-of-limiting-pre-training",
+      "source": "AI Futures Project",
+      "kind": "rss",
+      "publishedAt": "2026-12-02T17:02:18.000Z",
+      "topic": "Alignment",
+      "note": "Jakub Pachocki's proposal would freeze pre-training perplexity until monitoring catches up, and AI Futures judges it net-positive but incomplete. Perplexity can be gamed with tokenizer or objective changes without competent auditing, and post-training on current bases might still reach automated researcher capability. The analysis matters because it makes the overhang explicit: any pre-training-only cap buys serial time while stockpiling algorithmic slack.",
+      "author": "Thomas Larsen",
+      "readingMinutes": 7
+    },
+    {
+      "title": "Two podcasts about the quasi-cryptocalypse!",
+      "url": "https://scottaaronson.blog/?p=10425",
+      "source": "Scott Aaronson",
+      "kind": "rss",
+      "publishedAt": "2026-12-02T16:13:25.000Z",
+      "topic": "AGI",
+      "note": "Aaronson reconstructs the weeks from Anthropic's closed MIT briefing through the Cryptography Incident Response Group's quiet circulation to Monday's public LWE release. Along the way he places the result against a startling run — Riemann, VP≠VNP, matrix-multiplication exponent — solved in rapid succession by frontier systems. That sequencing reframes the story from one cipher to a broader loss of human exclusivity over hard theory.",
+      "author": "Scott",
+      "readingMinutes": 3
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "OpenAI",
+      "kind": "rss",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "topic": "Economics",
+      "note": "Between April and November weekly frontier-model requests per active business user rose 3.5x against 1.4x for all requests, led by engineering, IT and research. Departments where GPT-5.6 gained most on GDPval also grew frontier share faster, with correlation 0.34. The pattern gives a first measured link from benchmark deltas to willingness to pay for smarter models.",
+      "readingMinutes": 2
+    },
+    {
+      "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+      "url": "https://arxiv.org/abs/2612.04323v1",
+      "source": "arXiv cs.LG",
+      "kind": "arxiv",
+      "publishedAt": "2026-12-02T18:48:01.000Z",
+      "topic": "Alignment",
+      "note": "Van der Weij and colleagues formalize how RL changes trait frequencies as selection pressures that can be measured rather than narrated. Tests across pipelines to ~50B parameters show the decomposition predicts observed shifts. For control work the payoff is diagnostic: a way to trace which part of training is amplifying a misaligned tendency.",
+      "author": "Teun van der Weij, Paul M. Schindler, Joschka Braun"
+    },
+    {
+      "title": "If US AI slows down, what happens to Chinese AI?",
+      "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+      "source": "ChinaTalk",
+      "kind": "rss",
+      "publishedAt": "2026-12-03T10:58:26.000Z",
+      "topic": "Geopolitics",
+      "note": "Corvino estimates China trails by 7 months publicly and perhaps 9 internally, but would trail 13-14 months without copying US efficiency gains, distillation and leaked methods. Because capability scales sublinearly with compute, US material restrictions cost less lead than intuition suggests, and a six-month release hold roughly cancels a six-month drafting benefit. The arithmetic strengthens the unilateral-pacing case without settling whether Beijing would still sprint.",
+      "author": "Nick Corvino",
+      "readingMinutes": 29
+    },
+    {
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Dwarkesh Patel",
+      "kind": "rss",
+      "publishedAt": "2026-12-02T19:23:03.000Z",
+      "topic": "Alignment",
+      "note": "Dwarkesh Patel would amend Amodei's 60-90 day ban on using a new model to train its successor by requiring public deployment first. Internal recursive self-improvement is the most dangerous use, so a system too shaky to ship should not be trusted to build its replacement, and shipping forces monitors and safeguards to be built early. The proposal also names the incentive problem: as internal-external gaps widen, labs will prefer silent RSI unless rules tie progress to outside scrutiny.",
+      "author": "Dwarkesh Patel",
+      "readingMinutes": 18
+    }
+  ],
+  "stats": {
+    "considered": 281,
+    "sources": 53,
+    "model": "muse-spark-1.3"
+  }
+}
