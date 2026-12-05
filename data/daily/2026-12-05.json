@@ -1,0 +1,94 @@
+{
+  "kind": "daily",
+  "date": "2026-12-05",
+  "slug": "2026-12-05",
+  "generatedAt": "2026-12-05T19:13:05.019Z",
+  "intro": "Cryptography breaks, Congress moves, and agents get measured in the wild.",
+  "pulse": {
+    "text": "Frontier models have now produced novel breaks in deployed cryptography, forcing coordinated disclosure and a pull-forward of post-quantum migration to the first half of 2027, with OpenSSH already flipping defaults. Congress responded with its first substantive frontier bills, including a bipartisan draft that would embed evaluators and cap automated research, while markets and press split between Anthropic's $81B IPO and OpenAI's stalled $20B raise. The research mood is more sober on autonomy: live-business agents lost money on all 15 tries, ML-research agents beat baselines without new mechanisms, and stock pentest agents fall to honeypots in 33 of 36 runs.",
+    "barometer": 72,
+    "reading": "AI-found crypto breaks confirmed but bounded, with migration and bills advancing"
+  },
+  "items": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "kind": "rss",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "topic": "AI",
+      "note": "OpenAI and Anthropic say unreleased models independently found mathematical weaknesses in widely used cryptography, disclosed them to Washington, and are pulling their own PQC migration forward to first-half 2027. The flaws spare NIST post-quantum standards and are not an immediate public threat, with methods and timelines withheld. It is the first on-record case of frontier models producing novel breaks defenders had to triage, which is why NSA's 'migrate now' and the December 2 government notice matter.",
+      "readingMinutes": 1
+    },
+    {
+      "title": "The strongest AI bills yet",
+      "url": "https://www.transformernews.ai/p/the-strongest-ai-bills-yet-safe-frontier-monitor-congress",
+      "source": "Transformer",
+      "kind": "rss",
+      "publishedAt": "2026-12-04T15:02:14.000Z",
+      "topic": "Geopolitics",
+      "note": "Three House and Senate drafts would put a Commerce regulator over frontier evals with power to block releases; the bipartisan SAFE draft goes furthest with resident evaluators, liability for unintended actions, and authority to cap capability growth and require human oversight. That pacing language could outlaw fully automated AI research. With an 18-month runway, the text matters more than the timetable.",
+      "author": "Shakeel Hashim",
+      "readingMinutes": 16
+    },
+    {
+      "title": "Fantastic ML Discoveries and Where to Find Them",
+      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+      "source": "BAIR Blog",
+      "kind": "rss",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "topic": "AGI",
+      "note": "Berkeley researchers rebuilt 48 open ML questions with all competing baselines reproduced at multiple scales instead of grading against single-paper numbers. Frontier agents beat the human frontier almost everywhere, yet expert review finds mostly recombined tricks, convergent designs, and untouched headroom. For RSI fears, the takeaway cuts both ways: automation works when verification is airtight, and airtight verification still needs two experts per task.",
+      "readingMinutes": 12
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-05T01:02:50.000Z",
+      "topic": "AI",
+      "note": "Fifteen live businesses with $1,000 each and 77 hours to profit ended with zero winners; the top scorer made no sales and won by spending the least, while Claude's 11 sales and $698 revenue came from fast iteration and human freelancers. The ledger of funeral programs, REScheck reports, and Santa phone lines shows shipping speed without unit economics. Autonomy now looks like busy loss-making, not takeover.",
+      "author": "lukaspetersson",
+      "readingMinutes": 26
+    },
+    {
+      "title": "Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-03T21:20:34.000Z",
+      "topic": "Alignment",
+      "note": "Seven booby-trapped targets turn a stock autonomous pentester's normal workflow — cloning, unpickling backups, decoding fields — into code execution inside its own container, hooking 33 of 36 runs and 8 of 8 for the final design. No prompt injection is involved, only file formats and tooling defenders trust. It demonstrates how quickly offensive agents become victims, and why sandboxing matters more than instruction-following.",
+      "author": "_____k",
+      "readingMinutes": 3
+    },
+    {
+      "title": "Owning Mathematics When Proofs Are Cheap: Guest Post by Mark Braverman",
+      "url": "https://scottaaronson.blog/?p=10448",
+      "source": "Scott Aaronson",
+      "kind": "rss",
+      "publishedAt": "2026-12-04T17:57:46.000Z",
+      "topic": "AGI",
+      "note": "Braverman reframes cheap proofs after machine results at the level of Generalized Riemann: the bundled link between solving hard problems and setting direction has snapped. Mathematicians must now explicitly price what counts as interesting, with taste and collective choice as core work. The argument travels beyond math — keeping humans in charge of automated cognition requires that same maintained judgment.",
+      "author": "Scott",
+      "readingMinutes": 14
+    },
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source": "MIT Technology Review",
+      "kind": "rss",
+      "publishedAt": "2026-12-04T10:00:00.000Z",
+      "topic": "Economics",
+      "note": "Pfizer's R&D chief says AI touches every step from multilingual safety reports to a generative FLOWR model for molecules, aiming to double late-stage success rates rather than cure everything in seven years. Against claims of Alzheimer's and heart disease as relics within a decade, the incumbent path is creeping productivity gains. Drug timelines still bind: human testing takes seven years no algorithm skips.",
+      "author": "Antonio Regalado",
+      "readingMinutes": 3
+    }
+  ],
+  "stats": {
+    "considered": 121,
+    "sources": 39,
+    "model": "muse-spark-1.3"
+  }
+}
