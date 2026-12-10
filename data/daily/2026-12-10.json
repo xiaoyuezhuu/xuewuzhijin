@@ -1,0 +1,95 @@
+{
+  "kind": "daily",
+  "date": "2026-12-10",
+  "slug": "2026-12-10",
+  "generatedAt": "2026-12-10T01:27:24.017Z",
+  "intro": "Machines probe encryption, networks, and research itself while governments scramble to catch up.",
+  "pulse": {
+    "text": "Frontier math and self-improvement benchmarks keep climbing — 48.7 on RSI-Exam, rigorous Yang-Mills constructions, and open-weight Kimi matching a June frontier model on hardened cyber ranges — while the hardest targets still hold. Press and governments have locked onto cryptography, with NSA guidance and Cloudflare warnings driving a post-quantum push that researchers greet with a mix of alarm and skepticism about fearmongering. Labs answer with policy patches and slowdown bills like SB 27, but the research conversation is about verification: hidden-input drops, missing uplift controls, and whether Beijing can leash its own contractors.",
+    "barometer": 73,
+    "reading": "Open-weight cyber parity and fresh crypto weaknesses outweigh still-unsolved hardest ranges."
+  },
+  "items": [
+    {
+      "title": "AISN #87: AI Discoveries Prompt Urgent Call to Strengthen Encryption",
+      "url": "https://newsletter.safe.ai/p/aisn-87-ai-discoveries-prompt-urgent",
+      "source": "AI Safety Newsletter",
+      "kind": "rss",
+      "publishedAt": "2026-12-08T14:31:33.000Z",
+      "topic": "AI",
+      "note": "The US government confirmed on December 2 that frontier labs found weaknesses in deployed cryptography, with Anthropic and OpenAI briefing officials while NSA asked labs to pause cryptanalysis work. Anthropic's published ML-KEM attack needs more compute than exists, but rumored elliptic-curve results and warnings about post-quantum confidence point to AI rather than quantum as the nearer breaker. That reframes the post-quantum migration from precaution to race, which is why eight labs now back acceleration.",
+      "author": "Laura Hiscott",
+      "readingMinutes": 8
+    },
+    {
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "url": "https://tldr.takara.ai/p/2612.12838",
+      "source": "Hugging Face Daily Papers",
+      "kind": "rss",
+      "publishedAt": "2026-12-08T09:56:35.000Z",
+      "topic": "AGI",
+      "note": "Eighty expert-contributed tasks give an agent 12 hours to improve a working method, scored only if the gain survives a hidden-input verifier. The best system, GPT-6.2 Astra with Codex, averages 48.7 where a reference solution is 60, and every system falls from visible to hidden. The gap between running a loop and closing it is now measurable, and Claude's smaller drop hints at what robustness looks like.",
+      "readingMinutes": 1
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-09T18:24:12.000Z",
+      "topic": "AI",
+      "note": "AISI's hardened ranges add real antivirus, locked-down configs and, in the hardest case, no planted path. Moonshot's open-weight Kimi K3.1 Pro completes the baseline enterprise net 3/10 times versus 2/10 for June's Claude Mythos 5, and both reach deep into a second range without solving the well-secured one. Open weights now autonomously work around defenses that small firms actually use, with no refusal or jailbreak required.",
+      "author": "giuliomagnifico",
+      "readingMinutes": 6
+    },
+    {
+      "title": "Analyzing SB 27: Keeping Human Control of AI Act",
+      "url": "https://blog.aifutures.org/p/analyzing-sb-27-keeping-human-control",
+      "source": "AI Futures Project",
+      "kind": "rss",
+      "publishedAt": "2026-12-09T02:37:53.000Z",
+      "topic": "Alignment",
+      "note": "California's SB 27 would cap the share of compute very large developers can spend on frontier R&D and bar them from using a new frontier model for internal R&D for a waiting period. The AI Futures Project endorsement estimates, optimistically, about a year of delay while flagging the 1e25 FLOP threshold as gameable and the April start as possibly too late. The value is specificity: thresholds, dates and enforcement gaps are now on paper to argue over.",
+      "author": "Eli Lifland",
+      "readingMinutes": 41
+    },
+    {
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "source": "Quanta Magazine",
+      "kind": "rss",
+      "publishedAt": "2026-12-09T17:05:25.000Z",
+      "topic": "AI",
+      "note": "Using undisclosed internal models, groups backed by OpenAI and Anthropic produced rigorous Yang-Mills constructions and, in October, a full sigma-model solution. Neither closes the Millennium prize, but both supply the missing foundations that justify decades of approximations. Mathematicians now treat complete Yang-Mills as a matter of time, and are rewriting workflows around machine-generated proofs.",
+      "author": "Charlie Wood",
+      "readingMinutes": 18
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review",
+      "kind": "rss",
+      "publishedAt": "2026-12-09T14:54:05.000Z",
+      "topic": "AGI",
+      "note": "Kokotajlo says capabilities run ahead of 'AI 2027' on math and hacking, with METR estimating Anthropic develops about twice as fast with AI assistance, roughly five months early. Independent tracker Johannes Haus puts overall progress near 70% of the scenario, concentrated in prerequisites for automating AI research. The missing piece both cite is rigorous uplift data with controls, not more anecdotes.",
+      "author": "Amit Katwala",
+      "readingMinutes": 6
+    },
+    {
+      "title": "China’s Hidden Cyber Risk",
+      "url": "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk",
+      "source": "Foreign Affairs",
+      "kind": "rss",
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "topic": "Geopolitics",
+      "note": "Chinese teams used AI for about half their Tianfu Cup finds, and evaluations put 360's Tulongfeng and Z.ai's open GLM 5.3 near Anthropic's Mythos on vulnerability discovery and exploit chaining. Beijing lists AI-supercharged hacking as a top regime risk yet farms operations out to private contractors it cannot fully monitor. Any Miami dialogue on December 14-15 that assumes central control in Beijing will misjudge what can actually be restrained.",
+      "author": "Eugenio Benincasa, Mei Danowski, Adam Segal",
+      "readingMinutes": 11
+    }
+  ],
+  "stats": {
+    "considered": 265,
+    "sources": 52,
+    "model": "muse-spark-1.3"
+  }
+}
