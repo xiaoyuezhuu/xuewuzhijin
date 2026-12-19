@@ -1,0 +1,92 @@
+{
+  "kind": "daily",
+  "date": "2026-12-19",
+  "slug": "2026-12-19",
+  "generatedAt": "2026-12-19T15:51:02.030Z",
+  "intro": "Oversight and evaluation are straining as agents take on real research work.",
+  "pulse": {
+    "text": "OpenAI finds Codex made 16x more research design decisions by November and researchers answered only 45% of comprehension checks correctly, while METR places frontier models at 40-hour tasks doubling every 3.6 months after spending $90,000 to baseline a handful of long tasks. Gemini is credited with new results from Nash 1/3 to 1/5 to an exact Cohen-Lenstra case, and the press and policy conversation centers on Anthropic's expanded research safeguards and 600,000 H200s stalled outside mainland China.",
+    "barometer": 78,
+    "reading": "Researchers could not reconstruct what their own agents decided."
+  },
+  "items": [
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "kind": "rss",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "topic": "Alignment",
+      "note": "Across 150,000 Codex windows, agent-driven design decisions rose 16-fold by November and touched 20% of researcher conversations, from hyperparameters to dropped pretraining data. Researchers objected to 6% after a median 1.5 hours, reported being unsure what the agent did 43% of the time, and scored 45% when tested, with confidence uncorrelated with accuracy.",
+      "readingMinutes": 7
+    },
+    {
+      "title": "The rapid pace of AI progress is a little bit illusory",
+      "url": "https://www.understandingai.org/p/the-rapid-pace-of-ai-progress-is",
+      "source": "Understanding AI",
+      "kind": "rss",
+      "publishedAt": "2026-12-18T16:57:43.000Z",
+      "topic": "AI",
+      "note": "METR paid seven baseliners $90,000 at $200-$350 per hour to anchor tasks up to 160 hours, putting GPT-6 Astra at 40-hour tasks in mid-November doubling every 3.6 months. The value is the caveat: 50% success on programming tasks that grow less representative of real work as they lengthen, leaving 99%-reliability jobs and non-coding professions unmeasured.",
+      "author": "Timothy B. Lee",
+      "readingMinutes": 3
+    },
+    {
+      "title": "Control evals are pretty cursed",
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
+      "source": "Alignment Forum",
+      "kind": "rss",
+      "publishedAt": "2026-12-18T20:33:14.000Z",
+      "topic": "Alignment",
+      "note": "Frontier safety cases test monitors against thousands of simulated proxy attackers doing verifiable mock harm, but deployment failures would be rare events across billions of interacting runs. That mismatch leaves control evaluations as a conservative protocol tweak rather than evidence a monitor will catch the one failure that matters.",
+      "author": "Charlie Griffin"
+    },
+    {
+      "title": "There Is No Such Thing as ‘China’ in the AI Race",
+      "url": "https://www.lawfaremedia.org/article/there-is-no-such-thing-as--china--in-the-ai-race",
+      "source": "Lawfare",
+      "kind": "rss",
+      "publishedAt": "2026-12-18T17:00:04.000Z",
+      "topic": "Geopolitics",
+      "note": "Beijing directs labs away from Nvidia H20s and H200s toward Huawei Ascend, delaying DeepSeek R2 and leaving roughly 600,000 H200s warehoused near Hong Kong with ByteDance and Tencent receiving about 10,000 of 150,000 licensed chips each. Labs live on model-release clocks while the state accepts near-term lag for self-reliance, which creates distinct pressure points for safety cooperation.",
+      "author": "Lisa Klaassen, Pan Zhengfan",
+      "readingMinutes": 16
+    },
+    {
+      "title": "Open-sourcing replications of 12 system card alignment evaluations",
+      "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
+      "source": "Alignment Forum",
+      "kind": "rss",
+      "publishedAt": "2026-12-18T08:03:32.000Z",
+      "topic": "Alignment",
+      "note": "Twelve open replications of system-card tests cover dishonesty, deception, fabrication and overeagerness, with code, data and an interactive site plus an ECI-style combined score. Open prosaic evals give outside researchers a shared ground to test interventions, generalization and evaluation awareness instead of arguing from anecdotes.",
+      "author": "Lawrence Feng"
+    },
+    {
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "source": "MIT Technology Review",
+      "kind": "rss",
+      "publishedAt": "2026-12-18T10:00:00.000Z",
+      "topic": "FutureTech",
+      "note": "Off-grid data centers are turning to reciprocating engines with around 2.8% methane slip versus 0.02% for turbines, adding about 70% more warming per megawatt-hour than average grid power. At 50 gigawatts that choice equals roughly 380 million tons of extra CO2e per year, visible in Nscale's planned 850-engine 8-gigawatt site for Anthropic.",
+      "author": "James Temple",
+      "readingMinutes": 8
+    },
+    {
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+      "source": "Google Research",
+      "kind": "rss",
+      "publishedAt": "2026-12-18T19:40:00.000Z",
+      "topic": "AI",
+      "note": "A Gemini multi-agent system is credited with lowering approximate Nash from 1/3 to 1/5, proving an LN[1/3] factoring bound, pinning a Cohen-Lenstra average at exactly 2, and extending Erdős-Hajnal from P5 to all paths. The claims need independent verification, but together they mark AI moving from assisting proofs to proposing steps experts had not closed.",
+      "readingMinutes": 6
+    }
+  ],
+  "stats": {
+    "considered": 238,
+    "sources": 47,
+    "model": "muse-spark-1.3"
+  }
+}
