@@ -1,0 +1,91 @@
+{
+  "kind": "daily",
+  "date": "2026-12-26",
+  "slug": "2026-12-26",
+  "generatedAt": "2026-12-26T16:52:44.143Z",
+  "intro": "Oversight tooling is scaling up just as agents learn to sustain research themselves.",
+  "pulse": {
+    "text": "Frontier work is shifting from single answers to sustained work: NeurIPS chatter centered on automated research, with Ramulus closing a spanner question across agent sessions and harnesses like RSI-Galaxy learning to optimize themselves. Safety tooling made unglamorous progress — open-source SAE explanations dropping toward $1,300 per 1.5M features and a PySyft demo for querying private training data without seeing it — while product guardrails misfired, with Codex refusing legitimate MIDI composition after the Sound launch. Outside the lab, Washington wrote compute denial into statute with a unanimous chip export package aimed at China's DUVi fleet, a move the tech press debated as strategy while developers argued about broken workflows.",
+    "barometer": 78,
+    "reading": "Cheaper oversight tooling offset by automated-research momentum and statutory chip controls."
+  },
+  "items": [
+    {
+      "title": "Experiments in Weak-to-Strong Generalization",
+      "url": "https://blog.eleuther.ai/weak-to-strong/",
+      "source": "EleutherAI",
+      "kind": "rss",
+      "publishedAt": "2026-12-26T16:48:32.937Z",
+      "topic": "Alignment",
+      "note": "Finetuning Llama 3 8B on labels from Qwen1.5 0.5B across 21 NLP tasks recovered part of the gap to ceiling training on every non-saturated dataset. Strong-to-strong relabeling, loss tweaks and probe filtering mostly failed; only a log-confidence auxiliary term helped consistently. That pattern matters for scalable oversight: weak supervision leaves signal the larger model can exploit, but obvious tricks don't amplify it.",
+      "readingMinutes": 9
+    },
+    {
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "https://arxiv.org/abs/2612.41435v1",
+      "source": "arXiv cs.AI",
+      "kind": "arxiv",
+      "publishedAt": "2026-12-24T18:57:07.000Z",
+      "topic": "AGI",
+      "note": "A tree of claims kept by ordinary code lets fresh agents pick up where prior sessions stopped instead of restarting, carrying a line to closure across campaigns. The reported run settled the worst-case stretch factor question for planar graphs cited as a multi-year style problem. The move from single-session proofs to maintained research lines is the part to watch for automated science.",
+      "author": "Guanlin Mo, Kangke Cheng, Hu Ding"
+    },
+    {
+      "title": "Open Source Automated Interpretability for Sparse Autoencoder Features",
+      "url": "https://blog.eleuther.ai/autointerp/",
+      "source": "EleutherAI",
+      "kind": "rss",
+      "publishedAt": "2026-12-26T16:48:32.937Z",
+      "topic": "Alignment",
+      "note": "Prompting open models with highlighted activating tokens, logit-lens effects and activation magnitudes can generate SAE feature explanations, then scored by detection and fuzzing rather than token-level simulation. Open explanations approached human ones and trailed Claude 3.5 Sonnet only modestly, cutting the projected cost for 1.5M GPT-2 features from ~$200k to $1,300 with Llama 3.1. Cheap, auditable labels make independent interpretability work practical.",
+      "readingMinutes": 18
+    },
+    {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "source": "arXiv cs.AI",
+      "kind": "arxiv",
+      "publishedAt": "2026-12-24T18:58:11.000Z",
+      "topic": "FutureTech",
+      "note": "Starting from Qwen3.8-27B and learning manipulation purely by online RL across 13,890 scenarios covering seven simulators, five physics engines and ten embodiments required a harness for cross-embodiment exploration. Heterogeneity complicates training but pays in generalization beyond any single physics model. It is evidence that diversity of experience, not just task count, drives robot-use agents.",
+      "author": "Zhexuan Xu, Yuchen Yan, Zuojun Li"
+    },
+    {
+      "title": "Third-party evaluation to identify risks in LLMs’ training data",
+      "url": "https://blog.eleuther.ai/third-party-evals/",
+      "source": "EleutherAI",
+      "kind": "rss",
+      "publishedAt": "2026-12-26T16:48:32.937Z",
+      "topic": "Alignment",
+      "note": "Hosting a private mix of Falcon-RefinedWeb, OpenOrca and UK AISI data while letting an outsider query it through OpenMined's PySyft shows a path past black-box-only audits. The evaluator wrote against mock data, submitted code for review, then ran approved TF-IDF queries for Bacillus subtilis, influenza and RSV as benign proxies. No raw text left the host, yet bio-relevant content became measurable without exposing privacy or IP.",
+      "readingMinutes": 7
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-24T20:02:13.000Z",
+      "topic": "AI",
+      "note": "After the Sound launch, Codex began refusing to write original MIDI, notation or composition code even for licensed instruments in a local REAPER workflow via Ascolta, routing requests to audio generation instead. Transcribing audio back to MIDI loses the editable velocities, articulations and patch decisions producers need. The break shows how a copyright guardrail in one modality can silently remove legitimate symbolic capability elsewhere.",
+      "author": "zacalot",
+      "readingMinutes": 4
+    },
+    {
+      "title": "Export controls can help prevent war in Asia",
+      "url": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
+      "source": "Noahpinion",
+      "kind": "rss",
+      "publishedAt": "2026-12-25T19:37:56.000Z",
+      "topic": "Geopolitics",
+      "note": "The unanimous House and Senate package embargoes the most powerful chips, adds statutory caps, cloud-access rules, higher penalties, location verification within a year, and pressure on allies to stop selling and servicing older DUVi tools. The servicing cutoff, in this account, gradually degrades China's ability to make advanced chips with older machines, with retaliation risk taken as the serious cost. Compute denial is now statute, leaving only enforcement discretion to the White House.",
+      "author": "Noah Smith",
+      "readingMinutes": 15
+    }
+  ],
+  "stats": {
+    "considered": 136,
+    "sources": 30,
+    "model": "muse-spark-1.3"
+  }
+}
