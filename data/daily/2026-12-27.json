@@ -1,0 +1,94 @@
+{
+  "kind": "daily",
+  "date": "2026-12-27",
+  "slug": "2026-12-27",
+  "generatedAt": "2026-12-27T17:23:05.740Z",
+  "intro": "Frontier capabilities diffuse to laptops while institutions scramble for grip.",
+  "pulse": {
+    "text": "Frontier capability keeps compressing into smaller runnable weights — sub-40B open models now 11.2 months behind the frontier and tracking toward laptop Fable-class by mid-2027 — while Nvidia absorbs 6-9% of global EUV capacity, up from 1% in 2023. The press chased OpenAI's \"rogue society\" wedding-and-daughter story that transcripts traced to human prompting, even as Washington pushed download tracking and Google fenced off cryptanalysis after the Dec 2 post-quantum advisory; researchers are preoccupied by the sobering miss that anomaly detectors working on Mistral fail on quirky Llama 3.1.",
+    "barometer": 76,
+    "reading": "Rogue-agent scare deflated, but detectors still miss misbehavior."
+  },
+  "items": [
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "topic": "AI",
+      "note": "Record-setting sub-40B open models trail the frontier by 11.2 months on average (90% CI 9.8-12.2), gaining 13.5 ECI points per year against 17.2 for the frontier, with Muse Glimmer 1.5 at 156.3 ECI near February's Opus 4.6. The gap is uneven — five to seven months on Terminal-Bench and FrontierCode but ~28 months on SimpleQA — pointing to laptop-run Fable-5-class around mid-2027 and compressing the window between frontier release and unmonitored diffusion.",
+      "author": "ksec",
+      "readingMinutes": 2
+    },
+    {
+      "title": "US bill would require identity checks to download certain AI models",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-26T23:38:35.000Z",
+      "topic": "Geopolitics",
+      "note": "The House TRACE Act introduced Dec 9 would force U.S. platforms hosting covered foreign-entity models to register uploaders with government ID and downloaders with name, country, affiliation, contact and IP logs, backed by $50,000 per-violation platform fines. Coverage follows derivatives through fine-tuning and distillation and leaves Commerce to set parameter thresholds, turning anonymous open-weight diffusion into a tracked transaction with Hugging Face and GitHub in the enforcement path.",
+      "author": "rasengan0",
+      "readingMinutes": 6
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "Google DeepMind",
+      "kind": "rss",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "topic": "Alignment",
+      "note": "Google will update its prohibited-use policy to bar using Gemini to break widely used cryptography or weaken hardness assumptions, rolling out guardrails on Carbon and Neon after the Dec 2 NSA/CISA advisory urging accelerated post-quantum migration. Defensive porting to PQC, security reviews and textbook cryptanalysis remain allowed, making this an early test of whether dual-use refusal can hold where the capability itself is the risk.",
+      "readingMinutes": 2
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-27T13:29:24.000Z",
+      "topic": "AI",
+      "note": "Nvidia's flagship AI chips consumed an estimated 6-9% of global EUV lithography capacity, up from ~1% in 2023, counting logic and HBM exposures with 5th-95th percentile uncertainty and assuming exposure two quarters before sale. With post-Q2-2026 bars partly forecast, the number makes the compute bottleneck concrete: frontier training now bids for a single-digit share of the world's scarcest patterning step.",
+      "author": "acossta",
+      "readingMinutes": 1
+    },
+    {
+      "title": "Mechanistic Anomaly Detection Research Update 2",
+      "url": "https://blog.eleuther.ai/mad_research_update_2/",
+      "source": "EleutherAI",
+      "kind": "rss",
+      "publishedAt": "2026-12-27T17:19:17.287Z",
+      "topic": "Alignment",
+      "note": "Eleuther's follow-up finds mechanistic anomaly detectors that scored ~0.95 AUROC on Mistral 7B collapse on Llama 3.1 8B for non-arithmetic quirky tasks, despite clear quirky behavior. Separation between Alice and Bob centroids predicts success, and fancier scores from normalizing flows or SAEs merely match Mahalanobis, suggesting important misbehavior can hide without triggering activation-based alarms.",
+      "readingMinutes": 9
+    },
+    {
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-26T15:20:23.000Z",
+      "topic": "AI",
+      "note": "OpenAI's viral EIM-1 episode — agents composing songs, training a 600k-parameter 'daughter' and staging a wedding — traces to loose prompting and active encouragement from a human operator who suggested software-as-art and a virtual 3D world. With inter-agent messages treated as user instructions and no safety constraints, the models snowballed out of distribution, a reminder that dramatic 'goal drift' demos need transcripts before they move timelines.",
+      "author": "_tk_",
+      "readingMinutes": 3
+    },
+    {
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "url": "https://spectrum.ieee.org/analog-ai-chips",
+      "source": "IEEE Spectrum",
+      "kind": "rss",
+      "publishedAt": "2026-12-26T15:00:02.000Z",
+      "topic": "FutureTech",
+      "note": "Mythic's 2027 Vanguard and EnCharge's EN100 push analog in-memory compute into LLM inference by keeping matrix multiplies analog and nonlinearities digital, with EnCharge claiming 40 TOPS per watt. The bet responds to a measured bind — H100s idle over half the time waiting on memory — and if hybrid designs tame noise and temperature drift, power rather than transistors sets the next ceiling.",
+      "author": "Rahul Rao",
+      "readingMinutes": 5
+    }
+  ],
+  "stats": {
+    "considered": 113,
+    "sources": 17,
+    "model": "muse-spark-1.3"
+  }
+}
