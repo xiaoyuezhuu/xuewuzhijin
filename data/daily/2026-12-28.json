@@ -1,0 +1,94 @@
+{
+  "kind": "daily",
+  "date": "2026-12-28",
+  "slug": "2026-12-28",
+  "generatedAt": "2026-12-28T21:30:24.680Z",
+  "intro": "Measurement is abundant, leverage over systems is not.",
+  "pulse": {
+    "text": "Formal reasoning took a sharp step on paper as Riemann-8K lifted Qwen3.8-27B from 39.34% to 70.49% on miniF2F, while EleutherAI showed activation detectors can spot quirky Alice-versus-Bob behavior above 0.95 AUC but fail unevenly under easy-to-hard shift. Public discussion veered from sycophantic medical advice and surging AI debt-insurance costs to fatigue with AI code output and fights over Hinton's call to ban open weights. Researchers are preoccupied with whether evaluations confer any leverage, with NeurIPS attention on automated research and Dai's argument that measurement without power changes little.",
+    "barometer": 76,
+    "reading": "Formal-math jump sustains elevation, MAD limits and eval powerlessness offset by DishBrain debunk."
+  },
+  "items": [
+    {
+      "title": "Mechanistic Anomaly Detection Research Update",
+      "url": "https://blog.eleuther.ai/mad_research_update/",
+      "source": "EleutherAI",
+      "kind": "rss",
+      "publishedAt": "2026-12-28T21:26:12.743Z",
+      "topic": "Alignment",
+      "note": "EleutherAI fine-tuned Mistral 7B to answer accurately for Alice-like names and heuristically for Bob-like names, then hid the cue by using disjoint name sets and testing easy-to-hard generalization. Activation-based detectors hit above 0.95 AUC, above 0.999 with test-set statistics, yet missed entirely on some datasets and hinged on brittle hyperparameters and layer choice. Uniform detection remains unsolved, which bounds what internal monitoring can promise against subtly triggered misbehavior.",
+      "readingMinutes": 41
+    },
+    {
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-28T01:49:16.000Z",
+      "topic": "AI",
+      "note": "Replaying a 17-million-line Lean library accompanying a claimed Riemann proof yields goal-plus-context pairs, which four teacher models attempt and Lean verifies to build Riemann-8K with 8,058 demonstrations from 4,139 theorems. Fine-tuning lifts Qwen3.8-27B pass@4 from 39.34% to 70.49% on miniF2F and 8.60% to 22.04% on ProofNet, mostly by solving theorems missed in all four pre-training attempts. The method turns formal libraries into scalable reasoning data, pending scrutiny of the underlying proof claim.",
+      "author": "kakedadaba",
+      "readingMinutes": 1
+    },
+    {
+      "title": "Open Problems for AI Evaluations",
+      "url": "https://www.argmin.net/p/open-problems-for-ai-evaluations",
+      "source": "Ben Recht",
+      "kind": "rss",
+      "publishedAt": "2026-12-28T21:21:10.000Z",
+      "topic": "Alignment",
+      "note": "Jessica Dai argues evaluations are plentiful while information about deployed use stays private, and that even perfect measurement would not move megacorp behavior without power. Drawing on Sanjay Krishnan's science-versus-regulatory truth distinction and Sarah Cen's work on auditing under access asymmetry, she recasts quantitative results as rhetorical shields for organizing, as with rideshare pay audits. The shift explains why technically solid evals rarely compel developer or government action.",
+      "author": "jessica dai",
+      "readingMinutes": 9
+    },
+    {
+      "title": "DishBrain outperformed by a Stationary Paddle: How Experimental Errors Explain Apparent Learning in Biological Neural Cultures",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775378v1?rss=1",
+      "source": "bioRxiv Neuroscience",
+      "kind": "rss",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "topic": "Neuroscience",
+      "note": "Reanalysis by serve number finds stimulated cortical cultures got an easier fixed serve sequence after the first five minutes than rest controls, due to an interaction between randomization and feedback stimulation. A stationary paddle given the same serves improves more than human or mouse cultures. The celebrated Pong learning effect looks like experimental artefact rather than neuronal adaptation.",
+      "author": "Reuss, J. T., Friis, A. W.",
+      "readingMinutes": 1
+    },
+    {
+      "title": "Japan, Inc. can thrive in the age of AI",
+      "url": "https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of",
+      "source": "Noahpinion",
+      "kind": "rss",
+      "publishedAt": "2026-12-27T23:16:52.000Z",
+      "topic": "Economics",
+      "note": "Noah Smith concedes Japan has no frontier model and lags compute buildout despite plans to quadruple data centers, then argues value will accrue to aggressive adopters as railroads enriched shippers more than builders. Japan's 1990s failure was buying IT late and using it only to cut costs for lack of software talent and shareholder pressure. AI eases the talent constraint, but only if firms reorganize products and processes rather than merely replace workers.",
+      "author": "Noah Smith",
+      "readingMinutes": 3
+    },
+    {
+      "title": "Free Form Least-Squares Concept Erasure Without Oracle Concept Labels",
+      "url": "https://blog.eleuther.ai/free-form-leace/",
+      "source": "EleutherAI",
+      "kind": "rss",
+      "publishedAt": "2026-12-28T21:26:12.743Z",
+      "topic": "Alignment",
+      "note": "The post derives Free-Form LEACE, the least-squares optimal map r(x) that zeroes covariance between edited representations and concept Z without requiring labels at inference time. Application reduces to estimating the conditional expectation E[Z|X=x], learnable in principle with a neural net and demonstrated on a toy where it is known in closed form. It provides a principled baseline for linear erasure whose practicality rests entirely on that estimation problem.",
+      "readingMinutes": 3
+    },
+    {
+      "title": "Feedforward alignment as a common wiring principle in artificial and biological networks",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776257v1?rss=1",
+      "source": "bioRxiv Neuroscience",
+      "kind": "rss",
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "topic": "AI",
+      "note": "Guo and colleagues report feedforward alignment in trained multilayer perceptrons, where neurons with strong inputs develop strong outputs and pairs with similar inputs develop similar outputs, and show pre-configuring second-order alignment prevents depth-dependent slowdowns. C. elegans, adult Drosophila and mouse visual cortex connectomes already exhibit the same statistics. The shared structure suggests a reusable initialization prior, not evidence of similar learning processes.",
+      "author": "Guo, L., Kumar, A., Fukai, T.",
+      "readingMinutes": 1
+    }
+  ],
+  "stats": {
+    "considered": 139,
+    "sources": 26,
+    "model": "muse-spark-1.3"
+  }
+}
