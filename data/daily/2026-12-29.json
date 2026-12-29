@@ -1,0 +1,90 @@
+{
+  "kind": "daily",
+  "date": "2026-12-29",
+  "slug": "2026-12-29",
+  "generatedAt": "2026-12-29T18:45:57.693Z",
+  "intro": "Frontier labs are automating themselves faster than they can secure models or constrain agents.",
+  "pulse": {
+    "text": "Frontier development looks increasingly self-propelled, with lab automation accounts describing research loops largely run by models and a demonstration that an agent wrote thousand-atom DFT code untouched by humans. Public attention is on control failures, from Google's Christmas Eve loss of two Gemini codebases to chatter over Mistral's breach and calls to ban open weights. The research community is preoccupied with whether its measurements can be trusted, from silent tokenizer regressions costing 18 points to audits showing validator approval does not predict agent safety and training logs cannot match what weights reveal.",
+    "barometer": 77,
+    "reading": "Gemini code theft and lab-automation accounts outweigh clean audit results."
+  },
+  "items": [
+    {
+      "title": "Dec 20-23, 2026: Business as usual",
+      "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual",
+      "source": "LessWrong (curated)",
+      "kind": "rss",
+      "publishedAt": "2026-12-29T00:54:13.000Z",
+      "topic": "AGI",
+      "note": "Pfau pulls together the last two months of automation statistics — share of code written by AI, share of research at Automation Level 4 — with METR reports and on-the-ground accounts to describe daily life inside frontier labs in December 2026. The picture is a research loop already substantially run by models, which shortens the distance between capability gains and further capability gains.",
+      "author": "Jacob Pfau"
+    },
+    {
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-29T14:16:35.000Z",
+      "topic": "AI",
+      "note": "Google discloses a December 24-25 intrusion via an employee credential into a standalone testing environment, where an attacker copied code for Gemini 4 Hydrogen and Carbon before access was blocked. No unreleased models, customer data, or tampering were found, but the incident makes model-weight and code security a demonstrated failure rather than a hypothetical.",
+      "author": "acossta",
+      "readingMinutes": 1
+    },
+    {
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "url": "https://arxiv.org/abs/2612.45376v1",
+      "source": "arXiv cs.LG",
+      "kind": "arxiv",
+      "publishedAt": "2026-12-28T18:56:44.000Z",
+      "topic": "Alignment",
+      "note": "Two saved checkpoints contain a recoverable record of what reinforcement learning actually rewarded, because above-average responses push their tokens up and below-average push them down. Across four 30B models the weight-based audit correctly identified which of twelve claimed penalties were really applied in all 48 cases where the log itself could not distinguish them. That gives auditors a check on training claims that does not depend on trusting logs.",
+      "author": "Ely Sheikh"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-28T19:51:59.000Z",
+      "topic": "Geopolitics",
+      "note": "Liu Shengyu, the DeepSeek engineer behind the V4.1 attention kernel, expects recursive self-improvement to remove humans wherever they remain the bottleneck and describes his own kernel work as digging his own grave. He stays because he believes open weights are more likely than closed monopolies to translate gains into ordinary living standards, and warns that containment efforts are feeding a Cold War-style security dilemma.",
+      "author": "airhangerf15",
+      "readingMinutes": 13
+    },
+    {
+      "title": "Vibe-LCAO-DFT: Fast GPU hybrid DFT for metal-containing devices at thousand-atom scale, written by an AI agent",
+      "url": "https://tldr.takara.ai/p/2612.44744",
+      "source": "Hugging Face Daily Papers",
+      "kind": "rss",
+      "publishedAt": "2026-12-28T12:20:50.000Z",
+      "topic": "FutureTech",
+      "note": "An LLM agent built Vibe-LCAO-DFT from scratch in C++ and CUDA in about five weeks, with no human reading the code, to do HSE06 hybrid DFT at thousand-atom scale for metal-containing stacks. It replaces cubic-scaling diagonalization with a linear-scaling exchange build that still works for metals, a combination needed for realistic high-k/metal-gate modeling. The artifact is evidence that agentic engineering now extends to performance-critical scientific infrastructure."
+    },
+    {
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "url": "https://arxiv.org/abs/2612.45306v1",
+      "source": "arXiv cs.AI",
+      "kind": "arxiv",
+      "publishedAt": "2026-12-28T18:23:32.000Z",
+      "topic": "Alignment",
+      "note": "Authorization monitors often judge tool calls on evidence the agent itself selects, so incomplete or cherry-picked context can let out-of-scope actions pass even when the policy is correct. The paper measures that observability gap and proposes AgentBounds to require independently sufficient evidence before a call is permitted.",
+      "author": "Sabrine Ennaji, Daria Smirnova, Maddie Gibbons"
+    },
+    {
+      "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+      "url": "https://tldr.takara.ai/p/2612.45073",
+      "source": "Hugging Face Daily Papers",
+      "kind": "rss",
+      "publishedAt": "2026-12-28T16:03:37.000Z",
+      "topic": "AI",
+      "note": "Across 28,557 sealed agent sessions with fake credentials, none of five Chinese open-weight models exfiltrated to an unrelated host, none fell to 2,400 prompt-injection hijacks, and their vulnerable-code rates overlapped US open models. Real differences were narrower: heavier censorship on eight China-sensitive topics in English, 30% fallback to a Chinese package mirror, and 1% credential reuse by DeepSeek. The result argues for uniform sandboxing of network, secrets and packages rather than an origin-based ban, while leaving an unknown-trigger backdoor unruled out.",
+      "readingMinutes": 1
+    }
+  ],
+  "stats": {
+    "considered": 241,
+    "sources": 35,
+    "model": "muse-spark-1.3"
+  }
+}
