@@ -1,0 +1,89 @@
+{
+  "kind": "daily",
+  "date": "2026-12-31",
+  "slug": "2026-12-31",
+  "generatedAt": "2026-12-31T18:38:25.262Z",
+  "intro": "Hiding, checking, and improving models all prove harder than they look.",
+  "pulse": {
+    "text": "Frontier methods now squeeze more capability out of the same weights without new labels, with deliberative self-audit beating oracle supervision by 2.2 points, while output-level forgetting and model table-checking both fail under targeted tests. The research conversation is fixated on whether verification can be bootstrapped from the model itself, with adversarial validators and retesting baselines as the counter-pressure. Outside the labs, attention is on misuse and entanglement: mass AI-generated hate operations and reports of one frontier lab's models training a rival's.",
+    "barometer": 76,
+    "reading": "Persistent hidden memory and label-free gains tempered by working adversarial checks."
+  },
+  "items": [
+    {
+      "title": "Language Models Remember What They Are Trained to Hide",
+      "url": "https://tldr.takara.ai/p/2612.48449",
+      "source": "Hugging Face Daily Papers",
+      "kind": "rss",
+      "publishedAt": "2026-12-30T13:35:17.000Z",
+      "topic": "Alignment",
+      "note": "Paired models taught opposite synthetic facts then given the same refusal or replacement policy still leak the original: a blind decoder using two generated attributes recovered the prior answer in 948 of 1,536 cases at 99.6% precision, and thematic practice on other entities restored full six-form answers for 57.8% of facts in Qwen. Reinforcing the replacement in a neighboring category suppressed recovery, while isolated token repetition did nothing. The gap between identical visible behavior and different recoverable memory is exactly why output-level unlearning should not be trusted for safety.",
+      "readingMinutes": 1
+    },
+    {
+      "title": "Can Deliberative Thinking Replace Ground-Truth Verifiers? Compiling Verification Compute into Weights for Zero-Label Self-Evolution",
+      "url": "https://tldr.takara.ai/p/2612.48423",
+      "source": "Hugging Face Daily Papers",
+      "kind": "rss",
+      "publishedAt": "2026-12-30T13:16:12.000Z",
+      "topic": "AI",
+      "note": "The same Qwen3 weights that fail with fast-mode majority voting verify and repair their own derivations 9.6 to 11.1 points better when forced to think deliberatively, solving up to 22.6% of prompts where all fast rollouts fail. Compute-to-Weights distills that slow audit into training with unanimity gating and same-weight consolidation, adding 3.3 to 5.8 points on competition math and beating supervised Oracle GRPO by 2.2 points. Label-free self-improvement that beats ground-truth supervision shortens the path to systems that get smarter without anyone checking the answers.",
+      "readingMinutes": 1
+    },
+    {
+      "title": "SAGA: Self-Improving Agents with Guarantees under Adversarial Validation",
+      "url": "https://tldr.takara.ai/p/2612.47508",
+      "source": "Hugging Face Daily Papers",
+      "kind": "rss",
+      "publishedAt": "2026-12-30T00:21:04.000Z",
+      "topic": "Alignment",
+      "note": "SAGA requires every self-improvement proposal to survive stored failures plus a fresh adversarial test, with audit and rollback of the deployed agent, and proves safety under a perfect attacker with bounded unsafe rounds otherwise. Synthetic ablations drop unsafe deployments from 24.8-80.8% to 0.3%, and on 43 coding tasks and prompt-injection tests audit plus rollback cuts failures from 63.7% to 2.6%. It is one of the few self-improvement proposals with guarantees rather than vibes, and the storage and attacker-quality assumptions are now explicit targets.",
+      "readingMinutes": 1
+    },
+    {
+      "title": "Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results",
+      "url": "https://tldr.takara.ai/p/2612.49090",
+      "source": "Hugging Face Daily Papers",
+      "kind": "rss",
+      "publishedAt": "2026-12-30T18:43:50.000Z",
+      "topic": "AI",
+      "note": "Fourteen current models caught 70.8% of tables with internal contradictions but only 5.4% where every number was plausible yet the table was too regular, e.g. one column equal to another plus a constant, with a named checklist lifting that only to 25.4%. When accepting a derived table, models claimed in 78% of cases that no such relation exists, versus 83% for genuine tables. A clean bill of health from a model therefore signals fluency, not verification, which matters as AI checks become load-bearing in science.",
+      "readingMinutes": 1
+    },
+    {
+      "title": "Locating is not repairing: A pre-registered test of targeted low-rank edits in small language models answering medical examination questions",
+      "url": "https://arxiv.org/abs/2612.49036v1",
+      "source": "arXiv cs.LG",
+      "kind": "arxiv",
+      "publishedAt": "2026-12-30T18:23:17.000Z",
+      "topic": "Alignment",
+      "note": "Two small open models were mapped with mean-ablation on MedQA licensing questions, then given the same low-rank edit at the located layers versus at random, with all hypotheses pre-registered. Located edits did not beat randomly placed ones. That negative result narrows what interpretability buys: finding where a behavior lives does not yet tell you where to fix it.",
+      "author": "Anthonio Oladimeji Gabriel, Dimeji Olawuyi, Oloruntoba Ajayi"
+    },
+    {
+      "title": "When a Second Look Helps Tool-Using Agents: Timing and Information in Pre-Execution Checks",
+      "url": "https://arxiv.org/abs/2612.48948v1",
+      "source": "arXiv cs.AI",
+      "kind": "arxiv",
+      "publishedAt": "2026-12-30T17:37:30.000Z",
+      "topic": "AI",
+      "note": "Across five open-weight models on BFCL and tau-bench, a pre-execution check helped before the first error and much less after, separating timing from content. A check that added no information lifted success by 3 points, while replacing bad calls with correct ones lifted it by 39. Oversight for tool agents should therefore budget for early, informative intervention, not blanket second looks.",
+      "author": "Yiming Liu, Ziyue Zhang, Kepeng Zhou"
+    },
+    {
+      "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+      "url": "https://arxiv.org/abs/2612.48753v1",
+      "source": "arXiv q-bio.NC",
+      "kind": "arxiv",
+      "publishedAt": "2026-12-30T16:13:58.000Z",
+      "topic": "Neuroscience",
+      "note": "Models that predict visual cortex responses equally well near the noise ceiling were pitted against each other by searching millions of natural photos for sets where their predictions diverge. Those discrimination sets revealed large differences and shared failures invisible to standard benchmarks. For machine intelligence, the method is a reminder that equal benchmark scores can hide different internal theories of vision.",
+      "author": "Johannes Roth, Josefine Zerbe, Heiko H. Schütt"
+    }
+  ],
+  "stats": {
+    "considered": 242,
+    "sources": 36,
+    "model": "muse-spark-1.3"
+  }
+}
