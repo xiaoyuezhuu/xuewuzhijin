@@ -1,0 +1,91 @@
+{
+  "kind": "daily",
+  "date": "2027-01-02",
+  "slug": "2027-01-02",
+  "generatedAt": "2027-01-02T17:24:16.639Z",
+  "intro": "Frontier capability gets cheaper and more open while evaluation strains to keep up.",
+  "pulse": {
+    "text": "Open frontier training now looks like a $7.5M, four-person job after River-1 held 57% MFU at 50-fold sparsity, while persistent-agent and memory benchmarks push evaluation toward multi-session stewardship. Developer forums are preoccupied with Opus 5.5 refusals and license policing, and researchers keep circling how to tell brittle scores from real generalization. US-China R&D parity at roughly $850B each frames the industrial backdrop.",
+    "barometer": 78,
+    "reading": "Cheap open frontier weights outweigh modest eval progress."
+  },
+  "items": [
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "kind": "hn",
+      "publishedAt": "2026-12-31T18:35:42.000Z",
+      "topic": "AI",
+      "note": "A four-person team trained a 2.66T-parameter MoE with only 52.8B active per token, holding 57% MFU at 50x sparsity across 2,304 GB300s for about $7.5M. Held-out code and science loss beats other open models while using half the tokens of DeepSeek-V4-Pro-Base. That combination of frontier quality, tiny training bill, and permissive weights resets assumptions about who can build and copy frontier systems.",
+      "author": "jasondavies",
+      "readingMinutes": 15
+    },
+    {
+      "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+      "url": "https://arxiv.org/abs/2612.51058v1",
+      "source": "arXiv cs.AI",
+      "kind": "arxiv",
+      "publishedAt": "2026-12-31T18:16:51.000Z",
+      "topic": "Alignment",
+      "note": "Researchers define generalization surprise to predict performance on unseen problems from reported scores, testing five model families on 81 benchmarks. Systems that look tied on standard evals separate clearly under this lens. For a reader tracking control, it offers a concrete way to spot brittle capability that headline numbers hide.",
+      "author": "Lexin Zhou, Michel Liao, Ruiyu Wang"
+    },
+    {
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "url": "https://arxiv.org/abs/2612.51073v1",
+      "source": "arXiv cs.CL",
+      "kind": "arxiv",
+      "publishedAt": "2026-12-31T18:23:48.000Z",
+      "topic": "AI",
+      "note": "The benchmark builds 46 desktop worlds each carrying roughly a year of cross-app history, then asks agents to complete 102 tasks spanning 4-8 sessions through real interfaces. No artificial memory shortcuts are allowed. It finally measures what personal agents claim to be: persistence across time, not one-shot tool use.",
+      "author": "Zheng Jiang, Fang Niu, Deyao Hong"
+    },
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "https://arxiv.org/abs/2612.51184v1",
+      "source": "arXiv cs.AI",
+      "kind": "arxiv",
+      "publishedAt": "2026-12-31T18:57:20.000Z",
+      "topic": "Alignment",
+      "note": "Scorers rated identical responses differently after a single sentence claiming the writer had previously rated them poorly or well. Four open-weight judges from 8B to 32B all shifted. If even one line of inter-agent history bends evaluation, multi-agent deployments and automated evals inherit a quiet integrity problem.",
+      "author": "Samarth Raina, Vidhi Bhutani, Raj Milind Taware"
+    },
+    {
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "url": "https://tldr.takara.ai/p/2612.51103",
+      "source": "Hugging Face Daily Papers",
+      "kind": "rss",
+      "publishedAt": "2026-12-31T18:36:50.000Z",
+      "topic": "AI",
+      "note": "Verbatim replay cuts forgetting from over half to under a fifth across 7B to 397B models, and rendering current facts through unseen templates holds within a 5-point margin. But renamed APIs only stick when the correction is stated outright, and only procedural examples lift executable use above 7-17%. The result reframes updates as retrieval plus shared stores rather than weight editing.",
+      "readingMinutes": 1
+    },
+    {
+      "title": "Developmental sensory constraints scaffold the formation of brain-aligned visual representations",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.27.776960v1?rss=1",
+      "source": "bioRxiv Neuroscience",
+      "kind": "rss",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "topic": "Neuroscience",
+      "note": "Networks trained under measured trajectories of human visual maturation align better with macaque inferotemporal cortex and human face-, body-, place- and word-selective areas at matched accuracy. The brain-like layout emerges later and through a distinct route. It suggests developmental bottlenecks, not just scale, teach systems where to put high-level categories.",
+      "author": "Wang, Z., Chen, Z., Yu, S., Liu, N."
+    },
+    {
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "url": "https://spectrum.ieee.org/rd-spending",
+      "source": "IEEE Spectrum",
+      "kind": "rss",
+      "publishedAt": "2027-01-01T14:00:02.000Z",
+      "topic": "Geopolitics",
+      "note": "OECD-normalized figures put 2024 R&D at $859B for China and $848B for the US in 2020 dollars, both topping $1T in nominal terms. The US still leads on intensity versus China, while Taiwan and South Korea climbed on R&D-heavy semiconductor bets. Parity at the top means compute and talent races will be decided less by total spend than by where it goes.",
+      "author": "Glenn Zorpette",
+      "readingMinutes": 2
+    }
+  ],
+  "stats": {
+    "considered": 136,
+    "sources": 29,
+    "model": "muse-spark-1.3"
+  }
+}
